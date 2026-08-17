@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+transformers
+torch
+zipfile36
+sqlalchemy
+pymongo
